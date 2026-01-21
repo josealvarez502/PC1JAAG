@@ -14,10 +14,11 @@ public class PC1JAAG {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        System.out.println("hola mundo en java");
+        System.out.println("hola mundo en java JAAG");
         System.out.println("Quinto");
          System.out.println("Computacion");
         System.out.println("A");
     }
     
 }
+g
